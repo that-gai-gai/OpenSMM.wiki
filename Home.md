@@ -4,7 +4,8 @@
 ![stars](https://img.shields.io/github/stars/vaughngx4/OpenSMM?style=for-the-badge "")
 ![forks](https://img.shields.io/github/forks/vaughngx4/OpenSMM?style=for-the-badge "")
 
-## ADD IMAGE 
+![desktop-ui-1](https://github.com/that-gai-gai/OpenSMM/assets/68623807/c86c83de-ea7d-490a-81ab-c28233fdf5d4)
+
 
 1. [What is OpenSMM?](https://github.com/that-gai-gai/OpenSMM/wiki/Home/#what-is-opensmm)
 2. [Who is OpenSMM for?](https://github.com/that-gai-gai/OpenSMM/wiki/Home/#who-is-opensmm-for)
