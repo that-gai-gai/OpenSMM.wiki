@@ -6,12 +6,12 @@
 
 ## ADD IMAGE 
 
-1. What is OpenSMM?
-2. Who is OpenSMM for?
-3. What Problem Does OpenSMM Solve?
-4. What Design Principles Underlie OpenSMM?
-5. How Does OpenSMM Accomplish Its Goals?
-6. How Can I Contribute?
+1. [What is OpenSMM?](https://github.com/that-gai-gai/OpenSMM/wiki/Home/#what-is-opensmm)
+2. [Who is OpenSMM for?](https://github.com/that-gai-gai/OpenSMM/wiki/Home/#who-is-opensmm-for)
+3. [What Problem Does OpenSMM Solve?](https://github.com/that-gai-gai/OpenSMM/wiki/Home/#what-problem-does-opensmm-solve)
+4. [What Design Principles Underlie OpenSMM?](https://github.com/that-gai-gai/OpenSMM/wiki/Home/#what-design-principles-underlie-opensmm)
+5. [How Does OpenSMM Accomplish Its Goals?](https://github.com/that-gai-gai/OpenSMM/wiki/Home/#how-does-opensmm-accomplish-its-goals)
+6. [How Can I Contribute?](https://github.com/that-gai-gai/OpenSMM/wiki/Home/#how-can-i-contribute)
 
 ## What is OpenSMM?
 OpenSMM(Open Social Media Marketing) is a self-hosted social media marketing platform built to assist small businesses manage their social media more easily.
