@@ -1,4 +1,4 @@
-* Home
+<details><summary>## Home</summary></details>
 * Getting Started
 * How it Works
 * How to Deploy
@@ -6,7 +6,7 @@
 * Configuration
 * Plugins
 * Development Guide
-<details open>
+<details>
 <summary>* API Guide</summary>
   * Text 
     * Twitter
