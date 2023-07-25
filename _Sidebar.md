@@ -13,3 +13,14 @@
     * Mastodon
     * ActivityPub
     * Bluesky/AT Protocol
+  * Image
+    * Instagram
+    * Facebook
+    * Pinterest
+    * LinkedIN
+    * Tumblr
+  * Shortform Video
+    * TikTok
+    * Reels
+    * YouTube Shorts
+   
