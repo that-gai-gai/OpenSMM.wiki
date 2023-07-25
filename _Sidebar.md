@@ -6,8 +6,7 @@
 * Configuration
 * Plugins
 * Development Guide
-* API Guide
- * Text * Twitter
+* API Guide* * Text * Twitter
   * Threads
   * Mastodon
   * ActivityPub
