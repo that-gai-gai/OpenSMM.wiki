@@ -1,17 +1,19 @@
-<details>
-<summary>Home</summary>
-* Table of Contents
+<details><summary>Home</summary>
+
+* Table of Contents 
+
 </details>
 
-<details>
-<summary>Getting Started</summary>
+<details><summary>Getting Started</summary>
 </details>
 
 <details>
 <summary>How it Works</summary>
+
 * Usage
 * Tips & Tricks 
 * Scheduling
+
 </details>
 
 <details>
@@ -53,12 +55,3 @@
  * YouTube Shorts
 </details>
 </details>
-
-<summary>* API Guide</summary>
-  * Micro-Blogging
-  
-  * Multi-Media
-   
-  * Shortform Video
-   
-   </details>
