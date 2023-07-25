@@ -16,6 +16,17 @@
 ## What is OpenSMM?
 OpenSMM(Open Social Media Marketing) is a self-hosted social media marketing platform built to assist small businesses manage their social media more easily.
 
+## Who is OpenSMM for?
+OpenSMM(Open Social Media Marketing) is a self-hosted social media marketing platform built to assist small businesses manage their social media more easily.
+
+## What problem does OpenSMM solve?
+OpenSMM(Open Social Media Marketing) is a self-hosted social media marketing platform built to assist small businesses manage their social media more easily.
+
+## What design principles underlie OpenSMM?
+OpenSMM(Open Social Media Marketing) is a self-hosted social media marketing platform built to assist small businesses manage their social media more easily.
+
+## How Does OpenSMM Accomplish Its Goals
+OpenSMM
 
 
 ## :red_circle: Please Note:
