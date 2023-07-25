@@ -6,7 +6,8 @@
 * Configuration
 * Plugins
 * Development Guide
-* API Guide
+<details open>
+<summary>* API Guide</summary>
   * Text 
     * Twitter
     * Threads
@@ -23,4 +24,4 @@
     * TikTok
     * Reels
     * YouTube Shorts
-   
+   </details>
