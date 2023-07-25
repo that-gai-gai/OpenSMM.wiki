@@ -16,42 +16,50 @@
 
 </details>
 
-<details>
-<summary>How to Deploy</summary>
+<details><summary>How to Deploy</summary>
+
 * Configuration
 * Environment Variables
 * Authentication
 * Docker 
+
 </details>
 
-<details>
-<summary>Development Guide</summary>
+<details><summary>Development Guide</summary>
+
+* Installation
+* Front End Development
+* API Development
+
 </details>
 
-<details>
-<summary>API Guide</summary>
-<details>
-<summary>Micro-Blogging</summary>
+<details><summary>API Guide</summary>
+
+* <details><summary>Micro-Blogging</summary>
+
   * Twitter
   * Threads
   * Mastodon
   * ActivityPub
   * Bluesky/AT Protocol
-</details>
 
-<details>
-<summary>Multi-Media</summary>
- * Instagram
- * Facebook
- * Pinterest
- * LinkedIN
- * Tumblr
-</details>
+  </details>
 
-<details>
-<summary>Short-form Video</summary>
- * TikTok
- * Reels
- * YouTube Shorts
-</details>
+* <details><summary>Multi-Media</summary>
+
+  * Instagram
+  * Facebook
+  * Pinterest
+  * LinkedIN
+  * Tumblr
+
+  </details>
+
+* <details><summary>Short-form Video</summary>
+
+  * TikTok
+  * Reels
+  * YouTube Shorts
+
+ </details>
 </details>
