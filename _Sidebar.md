@@ -7,8 +7,9 @@
 * Plugins
 * Development Guide
 * API Guide
-* * Text * Twitter
-  * Threads
-  * Mastodon
-  * ActivityPub
-  * Bluesky/AT Protocol
+  * Text 
+    * Twitter
+    * Threads
+    * Mastodon
+    * ActivityPub
+    * Bluesky/AT Protocol
