@@ -1,14 +1,15 @@
-Welcome to the OpenSMM wiki!
-# OpenSMM
+# Welcome to the OpenSMM wiki!
 ![build status](https://img.shields.io/badge/build-passing-green?style=for-the-badge "")
 ![forks](https://img.shields.io/github/license/vaughngx4/OpenSMM?style=for-the-badge "")
 ![stars](https://img.shields.io/github/stars/vaughngx4/OpenSMM?style=for-the-badge "")
 ![forks](https://img.shields.io/github/forks/vaughngx4/OpenSMM?style=for-the-badge "")
 
+## ADD IMAGE 
+
 ## Description
 OpenSMM(Open Social Media Marketing) is a self-hosted social media marketing platform built to assist small businesses manage their social media more easily.
 
-![desktop-ui](docs/images/desktop-ui-1.gif "")
+
 
 ## :red_circle: Please Note:
 - This project is in early development stages.
