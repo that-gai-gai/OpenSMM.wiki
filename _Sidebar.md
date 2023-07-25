@@ -1,4 +1,7 @@
-<details><summary>## Home</summary></details>
+<details><summary>Home</summary></details>
+<details><summary>Home</summary></details>
+<details><summary>Home</summary></details>
+<details><summary>Home</summary></details>
 * Getting Started
 * How it Works
 * How to Deploy
